@@ -1,0 +1,9 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+.DS_Store
+Thumbs.db
+desktop.ini
+Impulse_Actual.mat
+Impulse_Tunned.mat
